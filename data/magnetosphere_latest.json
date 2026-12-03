@@ -1,32 +1,27 @@
 {
-  "ts": "2026-12-02T17:53:33.835982Z",
+  "ts": "2026-12-03T19:26:58.629603Z",
   "kpis": {
     "r0_re": 9.1,
     "geo_risk": "low",
     "storminess": "active",
     "dbdt": "low",
-    "lpp_re": 4.7,
-    "kp": 2.0
+    "lpp_re": 5.5,
+    "kp": 0.3
   },
   "sw": {
-    "n_cm3": 7.538083080964392,
-    "v_kms": 473.2870005289415,
-    "bz_nt": -6.151829154098219
+    "n_cm3": 7.968750789154849,
+    "v_kms": 474.5325373648049,
+    "bz_nt": -5.899468576280816
   },
   "trend": {
     "r0": "flat"
   },
   "chart": {
-    "mode": "absolute_tight",
+    "mode": "absolute",
     "amp": 1.0
   },
   "series": {
-    "r0": [
-      {
-        "t": "2026-12-01T22:43:48.039705+00:00",
-        "v": 9.18271947475096
-      }
-    ]
+    "r0": []
   },
   "explain": {
     "state": "Expanded / typical \u2022 Storminess: active \u2022 Grid stress: low",
