@@ -1,24 +1,24 @@
 {
   "status": "ok",
   "source": "tomsk",
-  "timestamp_utc": "2026-12-04T09:58:47.212375+00:00",
+  "timestamp_utc": "2026-12-04T18:56:23.746448+00:00",
   "last_modified": null,
-  "fundamental_hz": 7.853922879695893,
+  "fundamental_hz": 7.7,
   "harmonics_hz": {
-    "F1": 7.853922879695893,
-    "F2": 16.591813444346187,
-    "F3": 18.0,
-    "F4": 25.47377268373966,
-    "F5": 30.636747172474863
+    "F1": 7.7,
+    "F2": 14.9,
+    "F3": 21.0,
+    "F4": 28.2,
+    "F5": 35.4
   },
   "amplitude_idx": {},
-  "quality_score": 0.8785309697452344,
+  "quality_score": 0.8268630002674304,
   "usable": true,
   "quality_reasons": [],
   "confidence": "high-panels",
   "overlay_path": "runs/tomsk_overlay_full.png",
   "raw": {
-    "tsst_time": "2026-12-04T16:58:47.183916+00:00",
+    "tsst_time": "2026-12-05T01:56:23.722120+00:00",
     "roi": {
       "x0": 59,
       "y0": 31,
@@ -27,26 +27,26 @@
     },
     "group_boundaries_px": {
       "x_day0": 59,
-      "x_day1": 541,
-      "x_day2": 1023,
-      "day_w": 482.0,
+      "x_day1": 558,
+      "x_day2": 1057,
+      "day_w": 499.0,
       "x_day1_time": 522,
       "x_day2_time": 986,
       "day_w_time": 463.3333333333333
     },
     "debug": {
-      "x_frontier": 1357,
+      "x_frontier": 1057,
       "frontier_method": "activity_scan",
-      "frontier_activity_thr": 0.6537884593009948,
-      "frontier_activity_right_tail": 0.006357139442116022,
+      "frontier_activity_thr": 0.6998096644878388,
+      "frontier_activity_right_tail": 0.011232915334403515,
       "frontier_activity_run_px": 8,
       "x1_exclude_right_px": 90,
       "guard_px": 6,
-      "x_time": 1314,
-      "x_ideal": 1314,
-      "x_now": 1351,
-      "right_guard": 1351,
-      "delta_min_to_guard": 114.9928057553957,
+      "x_time": 1023,
+      "x_ideal": 1023,
+      "x_now": 1051,
+      "right_guard": 1051,
+      "delta_min_to_guard": 87.02158273381295,
       "pph": 19.305555555555554,
       "pph_source": "day_width",
       "tick_count": 5,
@@ -57,28 +57,28 @@
       "guard_applied": true,
       "age_hours": null,
       "stale_hours": 6.0,
-      "plausibility_reject_f2_count": 1,
-      "plausibility_selected_f2_rank": 1,
-      "family_scoring_used": false,
+      "plausibility_reject_f2_count": 0,
+      "plausibility_selected_f2_rank": 0,
+      "family_scoring_used": true,
       "family_best_f1": 7.2,
-      "family_best_score": 3.3384176850318905,
-      "family_candidate_count": 32,
+      "family_best_score": 3.1420794010162356,
+      "family_candidate_count": 31,
       "family_top3": [
         {
           "f1": 7.2,
-          "score": 3.3384176850318905
+          "score": 3.1420794010162356
         },
         {
           "f1": 7.25,
-          "score": 3.307111299037933
+          "score": 3.102525955438614
         },
         {
           "f1": 7.3,
-          "score": 3.278415870666504
+          "score": 3.0783744275569913
         }
       ],
       "family_score_threshold": 1.35,
-      "family_fallback_used": true
+      "family_fallback_used": false
     },
     "method": "tick-ruler px/h + adaptive frontier guard; day3(48–72h) time-anchor; stage1 plausibility gate + stage2 family scoring"
   }
