@@ -1,27 +1,24 @@
 {
   "status": "ok",
   "source": "tomsk",
-  "timestamp_utc": "2026-12-03T19:25:06.124573+00:00",
+  "timestamp_utc": "2026-12-04T09:58:47.212375+00:00",
   "last_modified": null,
-  "fundamental_hz": null,
+  "fundamental_hz": 7.853922879695893,
   "harmonics_hz": {
-    "F1": null,
-    "F2": 14.70602608062327,
-    "F3": 21.6092962436378,
-    "F4": 27.38619405478239,
-    "F5": 30.0
+    "F1": 7.853922879695893,
+    "F2": 16.591813444346187,
+    "F3": 18.0,
+    "F4": 25.47377268373966,
+    "F5": 30.636747172474863
   },
   "amplitude_idx": {},
-  "quality_score": 0.2,
-  "usable": false,
-  "quality_reasons": [
-    "f1_not_plausible",
-    "below_min_quality"
-  ],
+  "quality_score": 0.8785309697452344,
+  "usable": true,
+  "quality_reasons": [],
   "confidence": "high-panels",
   "overlay_path": "runs/tomsk_overlay_full.png",
   "raw": {
-    "tsst_time": "2026-12-04T02:25:06.110855+00:00",
+    "tsst_time": "2026-12-04T16:58:47.183916+00:00",
     "roi": {
       "x0": 59,
       "y0": 31,
@@ -30,30 +27,30 @@
     },
     "group_boundaries_px": {
       "x_day0": 59,
-      "x_day1": 566,
-      "x_day2": 1073,
-      "day_w": 507.0,
+      "x_day1": 541,
+      "x_day2": 1023,
+      "day_w": 482.0,
       "x_day1_time": 522,
       "x_day2_time": 986,
       "day_w_time": 463.3333333333333
     },
     "debug": {
-      "x_frontier": 1070,
+      "x_frontier": 1357,
       "frontier_method": "activity_scan",
-      "frontier_activity_thr": 0.3560140937566757,
-      "frontier_activity_right_tail": 0.01223576907068491,
+      "frontier_activity_thr": 0.6537884593009948,
+      "frontier_activity_right_tail": 0.006357139442116022,
       "frontier_activity_run_px": 8,
       "x1_exclude_right_px": 90,
       "guard_px": 6,
-      "x_time": 1033,
-      "x_ideal": 1033,
-      "x_now": 1064,
-      "right_guard": 1064,
-      "delta_min_to_guard": 96.3453237410072,
+      "x_time": 1314,
+      "x_ideal": 1314,
+      "x_now": 1351,
+      "right_guard": 1351,
+      "delta_min_to_guard": 114.9928057553957,
       "pph": 19.305555555555554,
       "pph_source": "day_width",
-      "tick_count": 4,
-      "tick_quality": 0.05555555555555555,
+      "tick_count": 5,
+      "tick_quality": 0.06944444444444445,
       "tick_used": false,
       "bias_minutes_applied": 0.0,
       "measured_bias_minutes": null,
@@ -64,20 +61,20 @@
       "plausibility_selected_f2_rank": 1,
       "family_scoring_used": false,
       "family_best_f1": 7.2,
-      "family_best_score": 3.483204412460327,
-      "family_candidate_count": 30,
+      "family_best_score": 3.3384176850318905,
+      "family_candidate_count": 32,
       "family_top3": [
         {
           "f1": 7.2,
-          "score": 3.483204412460327
+          "score": 3.3384176850318905
         },
         {
           "f1": 7.25,
-          "score": 3.4374313950538635
+          "score": 3.307111299037933
         },
         {
           "f1": 7.3,
-          "score": 3.423190200328827
+          "score": 3.278415870666504
         }
       ],
       "family_score_threshold": 1.35,
