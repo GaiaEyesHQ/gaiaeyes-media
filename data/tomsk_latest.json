@@ -1,24 +1,24 @@
 {
   "status": "ok",
   "source": "tomsk",
-  "timestamp_utc": "2026-12-15T11:32:38.070138+00:00",
+  "timestamp_utc": "2026-12-16T05:15:57.719286+00:00",
   "last_modified": null,
-  "fundamental_hz": 7.7,
+  "fundamental_hz": 7.322982193529606,
   "harmonics_hz": {
-    "F1": 7.7,
+    "F1": 7.322982193529606,
     "F2": 14.9,
-    "F3": 21.632671242952348,
+    "F3": 21.0,
     "F4": 28.2,
     "F5": 35.4
   },
   "amplitude_idx": {},
-  "quality_score": 0.8789911772075454,
+  "quality_score": 0.8641111631142465,
   "usable": true,
   "quality_reasons": [],
   "confidence": "high-panels",
   "overlay_path": "runs/tomsk_overlay_full.png",
   "raw": {
-    "tsst_time": "2026-12-15T18:32:38.052073+00:00",
+    "tsst_time": "2026-12-16T12:15:57.693992+00:00",
     "roi": {
       "x0": 59,
       "y0": 31,
@@ -28,25 +28,25 @@
     "group_boundaries_px": {
       "x_day0": 59,
       "x_day1": 568,
-      "x_day2": 1076,
-      "day_w": 508.5,
+      "x_day2": 1078,
+      "day_w": 509.5,
       "x_day1_time": 522,
       "x_day2_time": 986,
       "day_w_time": 463.3333333333333
     },
     "debug": {
-      "x_frontier": 1378,
+      "x_frontier": 1266,
       "frontier_method": "activity_scan",
-      "frontier_activity_thr": 0.6312690436840057,
-      "frontier_activity_right_tail": 0.0,
+      "frontier_activity_thr": 0.7403109312057495,
+      "frontier_activity_right_tail": 0.011932182125747204,
       "frontier_activity_run_px": 8,
       "x1_exclude_right_px": 90,
       "guard_px": 6,
-      "x_time": 1344,
-      "x_ideal": 1344,
-      "x_now": 1372,
-      "right_guard": 1372,
-      "delta_min_to_guard": 87.02158273381295,
+      "x_time": 1223,
+      "x_ideal": 1223,
+      "x_now": 1260,
+      "right_guard": 1260,
+      "delta_min_to_guard": 114.9928057553957,
       "pph": 19.305555555555554,
       "pph_source": "day_width",
       "tick_count": 5,
@@ -61,20 +61,20 @@
       "plausibility_selected_f2_rank": 0,
       "family_scoring_used": true,
       "family_best_f1": 7.2,
-      "family_best_score": 3.3401664733886722,
-      "family_candidate_count": 31,
+      "family_best_score": 3.2836224198341366,
+      "family_candidate_count": 32,
       "family_top3": [
         {
           "f1": 7.2,
-          "score": 3.3401664733886722
+          "score": 3.2836224198341366
         },
         {
           "f1": 7.25,
-          "score": 3.3112131893634795
+          "score": 3.2719005942344666
         },
         {
           "f1": 7.3,
-          "score": 3.295851469039917
+          "score": 3.2609640240669253
         }
       ],
       "family_score_threshold": 1.35,
