@@ -1,24 +1,27 @@
 {
   "status": "ok",
   "source": "tomsk",
-  "timestamp_utc": "2026-12-16T23:05:35.061831+00:00",
+  "timestamp_utc": "2026-12-17T03:17:28.973648+00:00",
   "last_modified": null,
-  "fundamental_hz": 7.435323125123978,
+  "fundamental_hz": null,
   "harmonics_hz": {
-    "F1": 7.435323125123978,
-    "F2": 14.380996057391167,
-    "F3": 21.0,
-    "F4": 28.2,
-    "F5": 35.4
+    "F1": null,
+    "F2": 15.453703022003173,
+    "F3": 18.0,
+    "F4": 25.643822619318964,
+    "F5": 30.0
   },
   "amplitude_idx": {},
-  "quality_score": 0.8173554382826154,
-  "usable": true,
-  "quality_reasons": [],
+  "quality_score": 0.2,
+  "usable": false,
+  "quality_reasons": [
+    "f1_not_plausible",
+    "below_min_quality"
+  ],
   "confidence": "high-panels",
   "overlay_path": "runs/tomsk_overlay_full.png",
   "raw": {
-    "tsst_time": "2026-12-17T06:05:35.041675+00:00",
+    "tsst_time": "2026-12-17T10:17:28.957059+00:00",
     "roi": {
       "x0": 59,
       "y0": 31,
@@ -35,18 +38,18 @@
       "day_w_time": 463.3333333333333
     },
     "debug": {
-      "x_frontier": 1142,
+      "x_frontier": 1228,
       "frontier_method": "activity_scan",
-      "frontier_activity_thr": 0.6805914103984833,
-      "frontier_activity_right_tail": 0.013436118140816689,
+      "frontier_activity_thr": 0.6810976445674896,
+      "frontier_activity_right_tail": 0.013094699010252953,
       "frontier_activity_run_px": 8,
       "x1_exclude_right_px": 90,
       "guard_px": 6,
-      "x_time": 1104,
-      "x_ideal": 1104,
-      "x_now": 1136,
-      "right_guard": 1136,
-      "delta_min_to_guard": 99.45323741007195,
+      "x_time": 1185,
+      "x_ideal": 1185,
+      "x_now": 1222,
+      "right_guard": 1222,
+      "delta_min_to_guard": 114.9928057553957,
       "pph": 19.305555555555554,
       "pph_source": "day_width",
       "tick_count": 5,
@@ -58,27 +61,27 @@
       "age_hours": null,
       "stale_hours": 6.0,
       "plausibility_reject_f2_count": 2,
-      "plausibility_selected_f2_rank": null,
-      "family_scoring_used": true,
+      "plausibility_selected_f2_rank": 2,
+      "family_scoring_used": false,
       "family_best_f1": 7.2,
-      "family_best_score": 3.105950665473938,
-      "family_candidate_count": 29,
+      "family_best_score": 3.268105161190033,
+      "family_candidate_count": 30,
       "family_top3": [
         {
           "f1": 7.2,
-          "score": 3.105950665473938
+          "score": 3.268105161190033
         },
         {
           "f1": 7.25,
-          "score": 3.076459562778473
+          "score": 3.25548769235611
         },
         {
           "f1": 7.3,
-          "score": 3.020731854438782
+          "score": 3.2245524764060973
         }
       ],
       "family_score_threshold": 1.35,
-      "family_fallback_used": false
+      "family_fallback_used": true
     },
     "method": "tick-ruler px/h + adaptive frontier guard; day3(48–72h) time-anchor; stage1 plausibility gate + stage2 family scoring"
   }
