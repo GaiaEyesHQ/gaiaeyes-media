@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:27:46Z",
+  "generated_at": "2026-12-23T03:33:26Z",
   "items": [
     {
       "source": "media",
@@ -749,22 +749,6 @@
       "location": "Senegal, Gambia"
     },
     {
-      "source": "gdacs",
-      "id": "FL1104328",
-      "ts": "2026-12-22T16:37:10Z",
-      "type": "flood",
-      "severity": "info",
-      "title": "Green flood alert in Italy",
-      "body": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-      "details": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
-      "lat": null,
-      "lon": null,
-      "links": [
-        "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
-      ],
-      "location": "Italy"
-    },
-    {
       "source": "media",
       "id": "us7000u7xj",
       "ts": "2026-12-22T17:43:31Z",
@@ -778,22 +762,6 @@
       "links": [
         "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
       ]
-    },
-    {
-      "source": "gdacs",
-      "id": "WF1034717",
-      "ts": "2026-12-22T20:00:56Z",
-      "type": "wildfire",
-      "severity": "info",
-      "title": "Green forest fire notification in Central African Republic, Chad",
-      "body": "On 19/12/2026, a forest fire started in Central African Republic, Chad,  until 22/12/2026.",
-      "details": "On 19/12/2026, a forest fire started in Central African Republic, Chad,  until 22/12/2026.",
-      "lat": null,
-      "lon": null,
-      "links": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717"
-      ],
-      "location": "Central African Republic, Chad"
     },
     {
       "source": "gdacs",
@@ -812,9 +780,56 @@
       "location": "Cameroon"
     },
     {
+      "source": "media",
+      "id": "us7000u7y7",
+      "ts": "2026-12-22T20:21:08Z",
+      "type": "quake",
+      "severity": "info",
+      "title": "229 km SE of Hihifo, Tonga",
+      "body": "229 km SE of Hihifo, Tonga",
+      "mag": 5.2,
+      "lat": -17.2391,
+      "lon": -172.1082,
+      "links": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7"
+      ]
+    },
+    {
+      "source": "gdacs",
+      "id": "WF1034721",
+      "ts": "2026-12-23T00:00:28Z",
+      "type": "wildfire",
+      "severity": "info",
+      "title": "Green forest fire notification in Argentina",
+      "body": "On 22/12/2026, a forest fire started in Argentina,  until 22/12/2026.",
+      "details": "On 22/12/2026, a forest fire started in Argentina,  until 22/12/2026.",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721"
+      ],
+      "location": "Argentina"
+    },
+    {
+      "source": "gdacs",
+      "id": "WF1034717",
+      "ts": "2026-12-23T00:01:17Z",
+      "type": "wildfire",
+      "severity": "info",
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "body": "On 19/12/2026, a forest fire started in Central African Republic, Chad,  until 22/12/2026.",
+      "details": "On 19/12/2026, a forest fire started in Central African Republic, Chad,  until 22/12/2026.",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717"
+      ],
+      "location": "Central African Republic, Chad"
+    },
+    {
       "source": "gdacs",
       "id": "WF1034682",
-      "ts": "2026-12-22T20:01:18Z",
+      "ts": "2026-12-23T00:01:36Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in Australia",
@@ -830,7 +845,7 @@
     {
       "source": "gdacs",
       "id": "WF1034709",
-      "ts": "2026-12-22T20:03:22Z",
+      "ts": "2026-12-23T00:03:37Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in South Sudan",
@@ -846,7 +861,7 @@
     {
       "source": "gdacs",
       "id": "WF1034719",
-      "ts": "2026-12-22T20:04:27Z",
+      "ts": "2026-12-23T00:04:56Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in Central African Republic",
@@ -861,24 +876,8 @@
     },
     {
       "source": "gdacs",
-      "id": "WF1034697",
-      "ts": "2026-12-22T20:06:51Z",
-      "type": "wildfire",
-      "severity": "info",
-      "title": "Green forest fire notification in Central African Republic",
-      "body": "On 13/12/2026, a forest fire started in Central African Republic,  until 21/12/2026.",
-      "details": "On 13/12/2026, a forest fire started in Central African Republic,  until 21/12/2026.",
-      "lat": null,
-      "lon": null,
-      "links": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034697"
-      ],
-      "location": "Central African Republic"
-    },
-    {
-      "source": "gdacs",
       "id": "WF1034720",
-      "ts": "2026-12-22T20:07:14Z",
+      "ts": "2026-12-23T00:07:36Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in South Sudan",
@@ -894,7 +893,7 @@
     {
       "source": "gdacs",
       "id": "WF1034651",
-      "ts": "2026-12-22T20:07:41Z",
+      "ts": "2026-12-23T00:08:20Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in South Sudan",
@@ -909,8 +908,24 @@
     },
     {
       "source": "gdacs",
+      "id": "WF1034697",
+      "ts": "2026-12-23T00:08:34Z",
+      "type": "wildfire",
+      "severity": "info",
+      "title": "Green forest fire notification in Central African Republic",
+      "body": "On 13/12/2026, a forest fire started in Central African Republic,  until 21/12/2026.",
+      "details": "On 13/12/2026, a forest fire started in Central African Republic,  until 21/12/2026.",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034697"
+      ],
+      "location": "Central African Republic"
+    },
+    {
+      "source": "gdacs",
       "id": "WF1034679",
-      "ts": "2026-12-22T20:09:47Z",
+      "ts": "2026-12-23T00:09:16Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in Nigeria",
@@ -926,7 +941,7 @@
     {
       "source": "gdacs",
       "id": "WF1034673",
-      "ts": "2026-12-22T20:09:56Z",
+      "ts": "2026-12-23T00:09:43Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in Central African Republic",
@@ -942,7 +957,7 @@
     {
       "source": "gdacs",
       "id": "WF1034660",
-      "ts": "2026-12-22T20:13:03Z",
+      "ts": "2026-12-23T00:12:54Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in Togo",
@@ -958,7 +973,7 @@
     {
       "source": "gdacs",
       "id": "WF1034699",
-      "ts": "2026-12-22T20:13:39Z",
+      "ts": "2026-12-23T00:14:40Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in South Sudan",
@@ -974,7 +989,7 @@
     {
       "source": "gdacs",
       "id": "WF1034680",
-      "ts": "2026-12-22T20:18:48Z",
+      "ts": "2026-12-23T00:17:55Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in Nigeria",
@@ -990,7 +1005,7 @@
     {
       "source": "gdacs",
       "id": "WF1034675",
-      "ts": "2026-12-22T20:19:48Z",
+      "ts": "2026-12-23T00:18:52Z",
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in South Sudan, Central African Republic",
@@ -1004,19 +1019,20 @@
       "location": "South Sudan, Central African Republic"
     },
     {
-      "source": "media",
-      "id": "us7000u7y7",
-      "ts": "2026-12-22T20:21:08Z",
-      "type": "quake",
+      "source": "gdacs",
+      "id": "FL1104328",
+      "ts": "2026-12-23T00:27:13Z",
+      "type": "flood",
       "severity": "info",
-      "title": "229 km SE of Hihifo, Tonga",
-      "body": "229 km SE of Hihifo, Tonga",
-      "mag": 5.2,
-      "lat": -17.2391,
-      "lon": -172.1082,
+      "title": "Green flood alert in Italy",
+      "body": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+      "details": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+      "lat": null,
+      "lon": null,
       "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7"
-      ]
+        "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
+      ],
+      "location": "Italy"
     }
   ]
 }
