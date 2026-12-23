@@ -1,24 +1,24 @@
 {
   "status": "ok",
   "source": "tomsk",
-  "timestamp_utc": "2026-12-22T20:30:16.296467+00:00",
+  "timestamp_utc": "2026-12-23T00:42:16.469568+00:00",
   "last_modified": null,
   "fundamental_hz": 7.7,
   "harmonics_hz": {
     "F1": 7.7,
-    "F2": 14.70012339875102,
-    "F3": 21.0,
+    "F2": 14.265324616432189,
+    "F3": 21.17943561822176,
     "F4": 28.2,
     "F5": 35.4
   },
   "amplitude_idx": {},
-  "quality_score": 0.8306123269231697,
+  "quality_score": 0.764872061578851,
   "usable": true,
   "quality_reasons": [],
   "confidence": "high-panels",
   "overlay_path": "runs/tomsk_overlay_full.png",
   "raw": {
-    "tsst_time": "2026-12-23T03:30:16.276246+00:00",
+    "tsst_time": "2026-12-23T07:42:16.441201+00:00",
     "roi": {
       "x0": 59,
       "y0": 31,
@@ -35,18 +35,18 @@
       "day_w_time": 463.3333333333333
     },
     "debug": {
-      "x_frontier": 1064,
+      "x_frontier": 1124,
       "frontier_method": "activity_scan",
-      "frontier_activity_thr": 0.6637514233589172,
-      "frontier_activity_right_tail": 0.013403454795479774,
+      "frontier_activity_thr": 0.664822307229042,
+      "frontier_activity_right_tail": 0.013257916085422039,
       "frontier_activity_run_px": 8,
       "x1_exclude_right_px": 90,
       "guard_px": 6,
-      "x_time": 1054,
-      "x_ideal": 1054,
-      "x_now": 1054,
-      "right_guard": 1058,
-      "delta_min_to_guard": 12.431654676258994,
+      "x_time": 1135,
+      "x_ideal": 1135,
+      "x_now": 1118,
+      "right_guard": 1118,
+      "delta_min_to_guard": -52.834532374100725,
       "pph": 19.305555555555554,
       "pph_source": "day_width",
       "tick_count": 5,
@@ -54,27 +54,27 @@
       "tick_used": false,
       "bias_minutes_applied": 0.0,
       "measured_bias_minutes": null,
-      "guard_applied": false,
+      "guard_applied": true,
       "age_hours": null,
       "stale_hours": 6.0,
-      "plausibility_reject_f2_count": 0,
-      "plausibility_selected_f2_rank": 0,
+      "plausibility_reject_f2_count": 1,
+      "plausibility_selected_f2_rank": null,
       "family_scoring_used": true,
       "family_best_f1": 7.2,
-      "family_best_score": 3.1563268423080446,
-      "family_candidate_count": 30,
+      "family_best_score": 2.9065138339996337,
+      "family_candidate_count": 31,
       "family_top3": [
         {
           "f1": 7.2,
-          "score": 3.1563268423080446
-        },
-        {
-          "f1": 7.25,
-          "score": 3.133627378940582
+          "score": 2.9065138339996337
         },
         {
           "f1": 7.3,
-          "score": 3.1210622429847716
+          "score": 2.8876061916351317
+        },
+        {
+          "f1": 7.35,
+          "score": 2.8876061916351317
         }
       ],
       "family_score_threshold": 1.35,
