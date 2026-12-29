@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:55:33Z",
+  "generated_at": "2026-12-29T07:56:41Z",
   "items": [
-    {
-      "source": "media",
-      "id": "us7000u8sg",
-      "ts": "2026-12-27T08:41:30Z",
-      "type": "quake",
-      "severity": "info",
-      "title": "South Sandwich Islands region",
-      "body": "South Sandwich Islands region",
-      "mag": 5,
-      "lat": -60.0381,
-      "lon": -27.9694,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg"
-      ]
-    },
-    {
-      "source": "media",
-      "id": "us7000u8tj",
-      "ts": "2026-12-27T11:47:22Z",
-      "type": "quake",
-      "severity": "info",
-      "title": "Reykjanes Ridge",
-      "body": "Reykjanes Ridge",
-      "mag": 5,
-      "lat": 57.7208,
-      "lon": -32.7721,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj"
-      ]
-    },
     {
       "source": "gdacs",
       "id": "WF1034758",
@@ -446,8 +416,8 @@
       "type": "wildfire",
       "severity": "info",
       "title": "Green forest fire notification in C\u00f4te d'Ivoire, Burkina Faso",
-      "body": "On 22/12/2026, a forest fire started in C\u00f4te d'Ivoire, Burkina Faso,  until 27/12/2026.",
-      "details": "On 22/12/2026, a forest fire started in C\u00f4te d'Ivoire, Burkina Faso,  until 27/12/2026.",
+      "body": "On 22/12/2026, a forest fire started in C\u00f4te d'Ivoire, Burkina Faso,  until 28/12/2026.",
+      "details": "On 22/12/2026, a forest fire started in C\u00f4te d'Ivoire, Burkina Faso,  until 28/12/2026.",
       "lat": null,
       "lon": null,
       "links": [
@@ -456,20 +426,34 @@
       "location": "C\u00f4te d'Ivoire, Burkina Faso"
     },
     {
-      "source": "gdacs",
-      "id": "FL1104324",
-      "ts": "2026-12-28T23:24:55Z",
-      "type": "flood",
+      "source": "media",
+      "id": "us7000u91t",
+      "ts": "2026-12-28T18:45:33Z",
+      "type": "quake",
       "severity": "info",
-      "title": "Green flood alert in Bolivia",
-      "body": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 11 deaths and 10 displaced .",
-      "details": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 11 deaths and 10 displaced .",
-      "lat": null,
-      "lon": null,
+      "title": "61 km WSW of Ternate, Indonesia",
+      "body": "61 km WSW of Ternate, Indonesia",
+      "mag": 5.1,
+      "lat": 0.5208,
+      "lon": 126.9013,
       "links": [
-        "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-      ],
-      "location": "Bolivia"
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
+      ]
+    },
+    {
+      "source": "media",
+      "id": "us7000u928",
+      "ts": "2026-12-28T19:48:14Z",
+      "type": "quake",
+      "severity": "info",
+      "title": "86 km SSW of Acajutla, El Salvador",
+      "body": "86 km SSW of Acajutla, El Salvador",
+      "mag": 5.3,
+      "lat": 12.8949,
+      "lon": -90.1782,
+      "links": [
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
+      ]
     },
     {
       "source": "gdacs",
@@ -710,6 +694,22 @@
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034759"
       ],
       "location": "Ghana"
+    },
+    {
+      "source": "gdacs",
+      "id": "FL1104324",
+      "ts": "2026-12-29T07:40:57Z",
+      "type": "flood",
+      "severity": "info",
+      "title": "Green flood alert in Bolivia",
+      "body": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 11 deaths and 10 displaced .",
+      "details": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 11 deaths and 10 displaced .",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      ],
+      "location": "Bolivia"
     }
   ]
 }
