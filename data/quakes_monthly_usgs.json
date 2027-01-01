@@ -1,19 +1,9 @@
 {
   "coverage_policy": "usgs_global_m5_utc_v1",
   "mode": "live-source",
-  "generated_at": "2026-12-31T06:34:46.818896+00:00",
-  "open_month": "2026-12-01",
+  "generated_at": "2027-01-01T07:03:17.884108+00:00",
+  "open_month": "2027-01-01",
   "months": [
-    {
-      "month": "2025-06-01",
-      "m5p": 118,
-      "count_basis": "verified_usgs_snapshot",
-      "coverage_verified": true,
-      "coverage_policy": "usgs_global_m5_utc_v1",
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-06-01T00%3A00%3A00%2B00%3A00&endtime=2025-07-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "a48d59f12c5ca47162015190dd73012a317ec45106f748fa386948d6f160a189",
-      "source_generated_at": "2026-12-31T06:34:47+00:00"
-    },
     {
       "month": "2025-07-01",
       "m5p": 413,
@@ -21,8 +11,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-07-01T00%3A00%3A00%2B00%3A00&endtime=2025-08-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "26b852a56b9b0ab97611c1bac634bcd475474fde91e467ca6cce0a211494f747",
-      "source_generated_at": "2026-12-31T06:34:47+00:00"
+      "source_sha256": "f8c9060332bd909541363b838865f3ed067b9784aaa95f85325a16a006254084",
+      "source_generated_at": "2027-01-01T07:03:18+00:00"
     },
     {
       "month": "2025-08-01",
@@ -31,8 +21,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-08-01T00%3A00%3A00%2B00%3A00&endtime=2025-09-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "6e8d1ece62992850f32dbbb64f5267c13715d9d0306bba55368c6909dd8ef4aa",
-      "source_generated_at": "2026-12-31T06:34:47+00:00"
+      "source_sha256": "2b8cd9d68fcd4b614b7633f6309cb2b3fb84428894a74deb6355bb7aff474d00",
+      "source_generated_at": "2027-01-01T07:03:18+00:00"
     },
     {
       "month": "2025-09-01",
@@ -41,8 +31,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-09-01T00%3A00%3A00%2B00%3A00&endtime=2025-10-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "b425a912841bfdb259dc58a17039e76fcd6fdf355f626b3b4f6d05cffbdf4b73",
-      "source_generated_at": "2026-12-31T06:34:48+00:00"
+      "source_sha256": "3f29387bf6bf224d8890a0c65e3d49dee9ad8679317a93e8c68c42b4ddf705c0",
+      "source_generated_at": "2027-01-01T07:03:19+00:00"
     },
     {
       "month": "2025-10-01",
@@ -51,8 +41,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-10-01T00%3A00%3A00%2B00%3A00&endtime=2025-11-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "82e66556f04b69a3ec17fdf20c5f36e0f478377db3afe8c60d77b8b3f2071bc2",
-      "source_generated_at": "2026-12-31T06:34:48+00:00"
+      "source_sha256": "b6ff122c6051af84f71376481059ba383ed61b086ceb5959987425d1f60bf6d6",
+      "source_generated_at": "2027-01-01T07:03:19+00:00"
     },
     {
       "month": "2025-11-01",
@@ -61,18 +51,18 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-11-01T00%3A00%3A00%2B00%3A00&endtime=2025-12-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "8b2a4ad470b90aed24a28d978053a95678f89c6d5f5f4d56a3920570ebae5cd1",
-      "source_generated_at": "2026-12-31T06:34:49+00:00"
+      "source_sha256": "108c605226d515b14a89fef7b6a46c25febd7cbbb5a2a4f9ffe1b5aa44f5f611",
+      "source_generated_at": "2027-01-01T07:03:20+00:00"
     },
     {
-      "month": "2026-05-01",
-      "m5p": 117,
+      "month": "2025-12-01",
+      "m5p": 158,
       "count_basis": "verified_usgs_snapshot",
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-05-01T00%3A00%3A00%2B00%3A00&endtime=2026-06-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "be5f145e8a759899b9c1b0a88532c27a5ea9933d85341509b3a692e0e13419ca",
-      "source_generated_at": "2026-12-31T06:34:49+00:00"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2025-12-01T00%3A00%3A00%2B00%3A00&endtime=2026-01-01T00%3A00%3A00%2B00%3A00",
+      "source_sha256": "892566de78d9a3e1309ce5b981840a6da6e9b60da5ca91dcd87138a3a10213af",
+      "source_generated_at": "2027-01-01T07:03:20+00:00"
     },
     {
       "month": "2026-06-01",
@@ -81,8 +71,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-06-01T00%3A00%3A00%2B00%3A00&endtime=2026-07-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "bf117686cc33867ffbecf27ac128d3e0eb3b961eb6556a0e5933183e27743fe9",
-      "source_generated_at": "2026-12-31T06:34:49+00:00"
+      "source_sha256": "e39fcde9da11e72f82011cd1ca96df5ef8bfa2e1bc5a543311d0a9dcff57bb62",
+      "source_generated_at": "2027-01-01T07:03:20+00:00"
     },
     {
       "month": "2026-07-01",
@@ -91,8 +81,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-07-01T00%3A00%3A00%2B00%3A00&endtime=2026-08-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "29bbdc415aff836cb353bc4949e3b1f22e0fafb357f13acef5d2faec844a3b16",
-      "source_generated_at": "2026-12-31T06:34:50+00:00"
+      "source_sha256": "ea065086dfaffeabad51114c74753235253c91de469c26a490b412d1df403624",
+      "source_generated_at": "2027-01-01T07:03:21+00:00"
     },
     {
       "month": "2026-08-01",
@@ -101,8 +91,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-08-01T00%3A00%3A00%2B00%3A00&endtime=2026-09-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "875a12685c4c769b8a5112ea35872fa311c271fb19bf6ac9deaa3df494de29a4",
-      "source_generated_at": "2026-12-31T06:34:50+00:00"
+      "source_sha256": "554a4f60fe3ad946f3aff8d56a3832cb550e1440a301743de2a10da41da34f76",
+      "source_generated_at": "2027-01-01T07:03:21+00:00"
     },
     {
       "month": "2026-09-01",
@@ -111,8 +101,8 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-09-01T00%3A00%3A00%2B00%3A00&endtime=2026-10-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "8de615a9b1a70c03fe046fbfb6331e8869ed3ce8f42efca044acaa11f0ad3e8a",
-      "source_generated_at": "2026-12-31T06:34:51+00:00"
+      "source_sha256": "105e524066b7486d623905574ce72ed210a7aa398d2c4e69602d59b1a37b98e9",
+      "source_generated_at": "2027-01-01T07:03:22+00:00"
     },
     {
       "month": "2026-10-01",
@@ -121,18 +111,28 @@
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-10-01T00%3A00%3A00%2B00%3A00&endtime=2026-11-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "bcb6e364a51e7ba685438986bbf7d4f1a9cd08bec74569a67dacb5fd640a5f4a",
-      "source_generated_at": "2026-12-31T06:34:51+00:00"
+      "source_sha256": "dbee94646b460613053470fe48ce1f6da6c8afa49c762cc10614f8169d5f4441",
+      "source_generated_at": "2027-01-01T07:03:22+00:00"
     },
     {
       "month": "2026-11-01",
-      "m5p": 155,
+      "m5p": 156,
       "count_basis": "verified_usgs_snapshot",
       "coverage_verified": true,
       "coverage_policy": "usgs_global_m5_utc_v1",
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-11-01T00%3A00%3A00%2B00%3A00&endtime=2026-12-01T00%3A00%3A00%2B00%3A00",
-      "source_sha256": "ae6cdaff470d5cca51ac736149bd44b1b74ff02ed592c627e120c68032b13c7b",
-      "source_generated_at": "2026-12-31T06:34:51+00:00"
+      "source_sha256": "ec1b0072939f8d1f287c96fab3edbe165dfcf1292d13f35fecc5a181754c1842",
+      "source_generated_at": "2027-01-01T07:03:23+00:00"
+    },
+    {
+      "month": "2026-12-01",
+      "m5p": 145,
+      "count_basis": "verified_usgs_snapshot",
+      "coverage_verified": true,
+      "coverage_policy": "usgs_global_m5_utc_v1",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=5&eventtype=earthquake&starttime=2026-12-01T00%3A00%3A00%2B00%3A00&endtime=2027-01-01T00%3A00%3A00%2B00%3A00",
+      "source_sha256": "99b6426c898d21bf84d777d054fa270b8249e412dbef57a102398b11f95a42be",
+      "source_generated_at": "2027-01-01T07:03:23+00:00"
     }
   ]
 }
