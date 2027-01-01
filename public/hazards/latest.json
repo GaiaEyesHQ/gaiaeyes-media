@@ -1,51 +1,6 @@
 {
-  "generated_at": "2027-01-01T00:16:49Z",
+  "generated_at": "2027-01-01T07:17:13Z",
   "items": [
-    {
-      "source": "media",
-      "id": "us7000u9ah",
-      "ts": "2026-12-30T02:14:09Z",
-      "type": "quake",
-      "severity": "info",
-      "title": "13 km SSE of Aomori, Japan",
-      "body": "13 km SSE of Aomori, Japan",
-      "mag": 5.1,
-      "lat": 40.7188,
-      "lon": 140.8193,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah"
-      ]
-    },
-    {
-      "source": "media",
-      "id": "us7000u9an",
-      "ts": "2026-12-30T03:48:10Z",
-      "type": "quake",
-      "severity": "info",
-      "title": "West Chile Rise",
-      "body": "West Chile Rise",
-      "mag": 5,
-      "lat": -40.9735,
-      "lon": -86.1878,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an"
-      ]
-    },
-    {
-      "source": "media",
-      "id": "us7000u9ay",
-      "ts": "2026-12-30T04:22:47Z",
-      "type": "quake",
-      "severity": "info",
-      "title": "88 km S of Lata, Solomon Islands",
-      "body": "88 km S of Lata, Solomon Islands",
-      "mag": 5.1,
-      "lat": -11.523,
-      "lon": 165.6935,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay"
-      ]
-    },
     {
       "source": "gdacs",
       "id": "FL1104341",
@@ -619,38 +574,6 @@
     },
     {
       "source": "gdacs",
-      "id": "WF1034809",
-      "ts": "2026-12-31T20:16:58Z",
-      "type": "wildfire",
-      "severity": "info",
-      "title": "Green forest fire notification in Central African Republic, Chad",
-      "body": "On 17/12/2026, a forest fire started in Central African Republic, Chad,  until 30/12/2026.",
-      "details": "On 17/12/2026, a forest fire started in Central African Republic, Chad,  until 30/12/2026.",
-      "lat": null,
-      "lon": null,
-      "links": [
-        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034809"
-      ],
-      "location": "Central African Republic, Chad"
-    },
-    {
-      "source": "gdacs",
-      "id": "FL1104324",
-      "ts": "2026-12-31T23:27:54Z",
-      "type": "flood",
-      "severity": "info",
-      "title": "Green flood alert in Bolivia",
-      "body": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
-      "details": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
-      "lat": null,
-      "lon": null,
-      "links": [
-        "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-      ],
-      "location": "Bolivia"
-    },
-    {
-      "source": "gdacs",
       "id": "WF1034822",
       "ts": "2027-01-01T00:05:04Z",
       "type": "wildfire",
@@ -840,6 +763,54 @@
         "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034820"
       ],
       "location": "Ethiopia, South Sudan"
+    },
+    {
+      "source": "gdacs",
+      "id": "WF1034809",
+      "ts": "2027-01-01T00:17:50Z",
+      "type": "wildfire",
+      "severity": "info",
+      "title": "Green forest fire notification in Central African Republic, Chad",
+      "body": "On 17/12/2026, a forest fire started in Central African Republic, Chad,  until 30/12/2026.",
+      "details": "On 17/12/2026, a forest fire started in Central African Republic, Chad,  until 30/12/2026.",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034809"
+      ],
+      "location": "Central African Republic, Chad"
+    },
+    {
+      "source": "gdacs",
+      "id": "WF1034826",
+      "ts": "2027-01-01T00:17:55Z",
+      "type": "wildfire",
+      "severity": "info",
+      "title": "Green forest fire notification in Brazil",
+      "body": "On 17/12/2026, a forest fire started in Brazil,  until 31/12/2026.",
+      "details": "On 17/12/2026, a forest fire started in Brazil,  until 31/12/2026.",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034826"
+      ],
+      "location": "Brazil"
+    },
+    {
+      "source": "gdacs",
+      "id": "FL1104324",
+      "ts": "2027-01-01T07:15:24Z",
+      "type": "flood",
+      "severity": "info",
+      "title": "Green flood alert in Bolivia",
+      "body": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
+      "details": "On 15/12/2026, a flood started in Bolivia, lasting until 28/12/2026 (last update). The flood caused 12 deaths and 11 displaced .",
+      "lat": null,
+      "lon": null,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      ],
+      "location": "Bolivia"
     }
   ]
 }
